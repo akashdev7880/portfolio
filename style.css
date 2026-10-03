@@ -1,7 +1,4 @@
-```css
-/* =========================
-   BASIC RESET
-========================= */
+
 
 * {
     margin: 0;
@@ -39,9 +36,8 @@ body {
 }
 
 
-/* =========================
-   SIDEBAR
-========================= */
+   /* SIDEBAR */
+
 
 .sidebar {
     background-color: #252525;
@@ -58,9 +54,9 @@ body {
 }
 
 
-/* =========================
-   PROFILE
-========================= */
+   /* PROFILE */
+
+
 
 .profile {
     text-align: center;
@@ -107,9 +103,8 @@ body {
 }
 
 
-/* =========================
-   CONTACT
-========================= */
+   /* CONTACT */
+
 
 .contact {
     border-top: 1px solid #3a3a3a;
@@ -323,9 +318,8 @@ section {
 }
 
 
-/* =========================
-   EDUCATION
-========================= */
+   /* EDUCATION */
+
 
 .education-container {
     border-left: 2px solid #3a3a3a;
@@ -511,9 +505,9 @@ section {
 }
 
 
-/* =========================
-   CONTACT BUTTON
-========================= */
+
+   /* CONTACT BUTTON */
+
 
 .email-button {
     display: inline-block;
@@ -558,9 +552,10 @@ footer {
 }
 
 
-/* =========================
-   TABLET
-========================= */
+
+   /* TABLET */
+
+
 
 @media screen and (max-width: 1000px) {
 
@@ -671,4 +666,4 @@ footer {
     }
 
 }
-```
+
